@@ -125,7 +125,6 @@ plt.show()
 
 <H3>OUTPUT:</H3>
 
-Show your code here
 <img width="1437" height="797" alt="image" src="https://github.com/user-attachments/assets/862e277c-b7ed-4b80-b4cc-c5c383c87268" />
 
 
